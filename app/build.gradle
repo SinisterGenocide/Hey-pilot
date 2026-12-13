@@ -6,8 +6,13 @@ android {
   applicationId 'com.heypilot.revanced'
   minSdk 28
   targetSdk 35
-  versionCode 1
-  versionName '0.1-test'
+  versionCode 2
+  versionName '0.2-offline-test'
  }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+ implementation 'com.alphacephei:vosk-android:0.3.75@aar'
+ implementation 'com.alphacephei:vosk-model-en:0.3.75@aar'
+ implementation 'net.java.dev.jna:jna:5.18.1@aar'
 }
